@@ -4,216 +4,58 @@
         <title>RoverCube | Portifolio</title>
         <link rel="stylesheet" href="style.css">
         <link rel="icon" href="tab_icon.png">
-
+        <script defer src="fadein.js" ></script>
+        
     </head>
     <body>
-        <div class="navbar">
-            <div class="nav-container">
-                <div class="nav-logo">
-                    <img src="images/nav-logo.png" alt="nav-logo">
-                    <div class="nav-logo-text">
-                        | RoverCube
-                    </div>
-                </div>
-                <div class="nav-menu">
-                    <div class="nav-link"><a href="/">Home</a></div>
-                    |
-                    <div class="nav-link"><a href="/socials">Socials</a></div>
-                    |
-                    <div class="nav-link"><a href="/projects">Projects</a></div>
-                    |
-                    <div class="nav-link"><a href="/portifolio">Portifolio</a></div>
-                </div>
+        <header class="wrap">
+            <nav class="navbar">
+                <a href="/" >
+                    <img class="nav-logo" src="images/logo.png" height="64px" decoding="async"></a>
+                <span class="avalability">
+                    <i class="dot"></i><span>open for commissions</span></span>
+            </nav></header>
+        <div class="port-hero wrap">
+            <span class="small"><i class="dot"></i>17 Y/O Game Artist and Programmer<i class="dot"></i></span>
+            <h1><span>checkout<br>my<br><a style="color: var(--highlight); font-family: AireExterior;" >work!</a></span></h1>
+            <span class="small">Blender<i class="dot"></i>Stylized Characters = Animation = Props</span>
+            <span class="small">Godot<i class="dot"></i> GDScript = GDShader</span>
+            <span class="small">Other<i class="dot"></i> UI/UX = PIxel art = Game design</span>
+        </div> 
+        <div class="port-work wrap">
+            <div class="work-header">
+                <span class="small textFadeIn">work filter <i class="dot"></i></span>
+                <button id="F-All"        >All</button>
+                <button id="F-Characters" >Characters</button>
+                <button id="F-Animation"  >Animation</button>
+                <button id="F-Props"      >Props</button>
+                <button id="F-Enviroment" >Enviroment</button>
+                <button id="F-Other"      >Other</button>
             </div>
-        </div>
+            <div class="work-galery wrap">
+                <article class="project reveal">                    
+                    <button>
+                        <div class="project-media">
+                            <img src="images/portifolio/blender+2d-rover.png" alt="a" loading="lazy">
+                            <span class="small">01</span>
+                            <div class="project-open">
+                                <img src="images/portifolio/projectOpen/off.png"      alt="off">
+                                <img src="images/portifolio/projectOpen/startoff.gif" alt="startop">
+                                <img src="images/portifolio/projectOpen/on.gif"       alt="on">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>rover cube</h3>
+                            <p>character</p>
+                        </div>
+                    </button>
 
-        <div class="home-section">
-            <div class="port-information">
-                <h1>Important Information</h1>
-                <p>I am a 17 year old guy from Brazil, and I've been making games since around 2020. I am expecialized in 2D-looking 3D games, Godot 4, and 2D pixel art, I'm very flexible and I can learn your workflow in no time, learning what is needed as we go. I hope that you'll find something of your interest in here, and if not, then i hope you liked my art :]</p>
-                <ul>
-                    <li>FirtName  | Yzaak</li>
-                    <li>LastName  | Silva</li>
-                    <li>Aliases   | Rover Cube</li>
-                    <li>BirthDate | 23/01/2009</li>
-                    <li>TimeZone  | GMT-3 (Brasília)</li>
-                    <li>Email     | rover.cube@proton.me</li>
-                    <li>Github    | @RoverCube</li>
-                </ul>
-                <h1>Skills</h1>
-                <ul class="skills">
-                    <div>
-                        <li>Game Engines</li>
-                        <ul>
-                            <li>GameMaker Studio 2</li>
-                            <li>Godot</li>
-                            <li>Rpg Maker</li>
-                            <li>Scratch</li>
-                        </ul>
-                    </div>
-                    
-                    <div>
-                        <li>Blender</li>
-                        <ul>
-                            <li>NPR (Stylized Render)</li>
-                            <li>Hard Surface Modeling</li>
-                            <li>Prop Design</li>
-                            <li>Character Modeling</li>
-                            <li>Cloth Simulation</li>
-                            <li>Geometry Nodes</li>
-                            <li>UV Unwrapping</li>
-                            <li>Texture Work</li>
-                            <li>Materials</li>
-                            <li>Rigging</li>
-                        </ul>
-                    </div>
-                    
-                    <div>
-                        <li>Coding</li>
-                        <ul>
-                            <li>Bash</li>
-                            <li>C</li>
-                            <li>Gdscript</li>
-                            <li>Gdshader</li>
-                            <li>Python</li>
-                            <li>Html</li>
-                            <li>Css</li>
-                        </ul>
-                    </div>
+                </article>
 
-                    <div>
-                        <li>Linux</li>
-                        <ul>
-                            <li>GNU</li>
-                            <li>Arch linux</li>
-                            <li>Linux Mint</li>
-                        </ul>
-                    </div>
-                        
-                    <div>
-                        <li>2D Software</li>
-                        <ul>
-                            <li>Aseprite</li>
-                            <li>Clipstudio</li>
-                            <li>Krita</li>
-                            <li>Paint.net</li>
-                        </ul>
-                    </div>
 
-                    
-                    <div>
-                        <li>Arduino</li>
-                        <li>Animation</li>
-                        <li>BlockBench</li>
-                        <li>Character Design</li>
-                        <li>Game Design</li>
-                        <li>Prop Design</li>
-                        <li>UI/UX</li>                        
-                    </div>
-                    
-                </ul>
-            </div>
-            <h1 id="artworks">==== ArtWorks ====</h1>
 
-            <h2>-- 2D Drawing --</h2>
-            <div class="port-galery">
-                <div class="port-iten"><a href="images/portifolio/2d-wallpaper-wip.png" target="_blank"><img src="images/portifolio/2d-wallpaper-wip.png" alt="art" height="256"></a>
-                    <p>Wallpaper of my<br>"dream game" <a class="port-wip">WIP</a></p></div>
-                <div class="port-iten"><a href="images/portifolio/2d-burnout.png" target="_blank"><img src="images/portifolio/2d-burnout.png" alt="art" height="256"></a>
-                    <p>Cool wallpaper</p></div>
-                <div class="port-iten"><a href="images/portifolio/2d-character-consept-1.png" target="_blank"><img src="images/portifolio/2d-character-consept-1.png" alt="art" height="256"></a>
-                    <p>Consept Character <a class="port-wip">WIP</a></p></div>
-                <div class="port-iten"><a href="images/portifolio/2d-character-consept-2.png" target="_blank"><img src="images/portifolio/2d-character-consept-2.png" alt="art" height="256"></a>
-                    <p>Consept Character <a class="port-wip">WIP</a></p></div>
-                <div class="port-iten"><a href="images/portifolio/2d-character-consept-3.png" target="_blank"><img src="images/portifolio/2d-character-consept-3.png" alt="art" height="256"></a>
-                    <p>Consept Character <a class="port-wip">WIP</a></p></div>
-                <div class="port-iten"><a href="images/portifolio/2d-character-consept-4.png" target="_blank"><img src="images/portifolio/2d-character-consept-4.png" alt="art" height="256"></a>
-                    <p>Consept Character <a class="port-wip">WIP</a></p></div>
-                <div class="port-iten"><a href="images/portifolio/2d-character-consept-5.png" target="_blank"><img src="images/portifolio/2d-character-consept-5.png" alt="art" height="256"></a>
-                    <p>Soda Man <a class="port-wip">WIP</a></p></div>
-                <div class="port-iten"><a href="images/portifolio/2d-character-consept-6.png" target="_blank"><img src="images/portifolio/2d-character-consept-6.png" alt="art" height="256"></a>
-                    <p>Potato frog character <a class="port-wip">WIP</a></p></div>
-                <div class="port-iten"><a href="images/portifolio/2d-weapon-consept.png" target="_blank"><img src="images/portifolio/2d-weapon-consept.png" alt="art" height="256"></a>
-                    <p>Frog Bazooka <a class="port-wip">WIP</a></p></div>
-                <div class="port-iten"><a href="images/portifolio/2d-energy-weapon-1.png" target="_blank"><img src="images/portifolio/2d-energy-weapon-1.png" alt="art" height="256"></a>
-                    <p>Energy Sword | Connected</p></div>
-                <div class="port-iten"><a href="images/portifolio/2d-energy-weapon-2.png" target="_blank"><img src="images/portifolio/2d-energy-weapon-2.png" alt="art" height="256"></a>
-                    <p>Energy Sword | Separated</p></div>
-            </div>
-            <h2>-- Action RPG project | <a class="port-wip" style="font-size: 22px;">WIP</a> --</h2>
-            <div class="port-galery">
-                <div class="port-iten"><a href="images/portifolio/arpg-back-idle.gif" target="_blank"><img src="images/portifolio/arpg-back-idle.gif" alt="art" height="128"></a>
-                    <p>Scrapped<br>animation</p></div>
-                <div class="port-iten"><a href="images/portifolio/arpg-idle.gif" target="_blank"><img src="images/portifolio/arpg-idle.gif" alt="art" height="128"></a>
-                    <p>Finished<br>idle animation</p></div>
-                <div class="port-iten"><a href="images/portifolio/arpg-run.gif" target="_blank"><img src="images/portifolio/arpg-run.gif" alt="art" height="128"></a>
-                    <p><a class="port-wip">WIP</a> Run blockout<br>animation</p></div>
-                <div class="port-iten"><a href="images/portifolio/arpg-walk-right.gif" target="_blank"><img src="images/portifolio/arpg-walk-right.gif" alt="art" height="128"></a>
-                    <p><a class="port-wip">WIP</a> walk cycle<br>blockout</p></div>
-                <div class="port-iten"><a href="images/portifolio/arpg-walks.gif" target="_blank"><img src="images/portifolio/arpg-walks.gif" alt="art" height="128"></a>
-                    <p><a class="port-wip">WIP</a> walk cycle</p></div>
-                <div class="port-iten"><a href="images/portifolio/arpg-healthbar.png" target="_blank"><img src="images/portifolio/arpg-healthbar.png" alt="art" height="128"></a>
-                    <p>Health bar Consept</p></div>
-            </div>
-            <h2>-- Blender --</h2>
-            <div class="port-galery">
-                <div class="port-iten"><a href="images/portifolio/blender-screentones-material.png" target="_blank"><img src="images/portifolio/blender-screentones-material.png" alt="art" height="256"></a>
-                    <p>Comic style<br>blender material</p></div>
-                <div class="port-iten"><a href="images/portifolio/blender-sword.gif" target="_blank"><img src="images/portifolio/blender-sword.gif" alt="art" height="256"></a>
-                    <p>A sword of my<br>"dream game"<br>with a stylized<br>material</p></div>
-                <div class="port-iten"><a href="images/portifolio/blender-effect-lines.gif" target="_blank"><img src="images/portifolio/blender-effect-lines.gif" alt="art" height="256"></a>
-                    <p>Effect made with<br>geometry nodes</p></div>
-                <div class="port-iten"><a href="images/portifolio/blender-2d-fire-material.gif" target="_blank"><img src="images/portifolio/blender-2d-fire-material.gif" alt="art" height="256"></a>
-                    <p>2D fire material</p></div>
-                <div class="port-iten"><a href="images/portifolio/blender-rig-character-1.png" target="_blank"><img src="images/portifolio/blender-rig-character-1.png" alt="art" height="256"></a>
-                    <p>Fully rigged character</p></div>
-                <div class="port-iten"><a href="images/portifolio/blender-rig-character-2.gif" target="_blank"><img src="images/portifolio/blender-rig-character-2.gif" alt="art" height="256"></a>
-                    <p>Another rigged character</p></div>
-                <div class="port-iten"><a href="images/portifolio/blender+2d-rover.png" target="_blank"><img src="images/portifolio/blender+2d-rover.png" alt="art" height="256"></a>
-                    <p>Blender + Krita</p></div>
-                <div class="port-iten"><a href="images/portifolio/blender-puffer-fish.gif" target="_blank"><img src="images/portifolio/blender-puffer-fish.gif" alt="art" height="256"></a>
-                    <p>Rigged puffer fish<br>character</p></div>
-                <div class="port-iten"><a href="images/portifolio/blender-puffer-fish.png" target="_blank"><img src="images/portifolio/blender-puffer-fish.png" alt="art" height="256"></a>
-                    <p></p></div>
-                
-                <div class="port-iten"><a href="images/portifolio/blender-wallpaper.gif" target="_blank"><img src="images/portifolio/blender-wallpaper.gif" alt="art" height="256"></a>
-                    <p>Wallpaper consept</p></div>
-                <div class="port-iten"><a href="images/portifolio/blender-weapon-1.png" target="_blank"><img src="images/portifolio/blender-weapon-1.png" alt="art" height="256"></a>
-                    <p>Anchor Weapon</p></div>
-                <div class="port-iten"><a href="images/portifolio/blender-energy-sword.png" target="_blank"><img src="images/portifolio/blender-energy-sword.png" alt="art" height="256"></a>
-                    <p>Energy Sword</p></div>
-
-                <div class="port-iten"><a href="images/portifolio/blender-old-character.png" target="_blank"><img src="images/portifolio/blender-old-character.png" alt="art" height="256"></a>
-                    <p>Old unrigged character</p></div>
 
             </div>
-            <h2>-- Blockbench --</h2>
-            <div class="port-galery">
-                <div class="port-iten"><a href="images/portifolio/texture-tererecas.gif" target="_blank"><img src="images/portifolio/texture-tererecas.gif" alt="art" height="256"></a>
-                    <p>Minecraft texture<br>Tererecas Equipments <a class="port-wip">WIP</a></p></div>
-            </div>
-            <h2>-- GD-Shader --</h2>
-            <div class="port-galery">
-            </div>
-            <h2>-- Metroid-vania Game | <a class="port-wip" style="font-size: 22px;">WIP</a> --</h2>
-            <div class="port-galery">
-                <div class="port-iten"><a href="images/portifolio/arpg-sunrise.png" target="_blank"><img src="images/portifolio/arpg-sunrise.png" alt="art" height="256"></a>
-                    <p>Cutscene consept</p></div>
-
-            </div>
-            
-            <h1 id="godot">==== Godot ====</h1>
-            <div class="port-galery">
-                <div class="port-iten"><a href="images/portifolio/gd-arpg.gif" target="_blank"><img src="images/portifolio/gd-arpg.gif" alt="art" height="256"></a>
-                    <p>Arpg abandoned project</p></div>
-
-            </div>
-
-            </div>
-        </div>
-
-        <div class="footer">
-            foot
         </div>
     </body>
 </html>

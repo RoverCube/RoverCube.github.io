@@ -1,217 +1,208 @@
 /**= Main Stuff =**/
+@font-face {
+    font-family: 'Astonpoliz'; /*a name to be used later*/
+    src: url('astonpoliz.ttf'); /*URL to font*/
+}
+@font-face {
+    font-family: 'AireExterior'; /*a name to be used later*/
+    src: url('aire-exterior.ttf'); /*URL to font*/
+}
 body {
     margin: auto;
-}
-
-@font-face {
-    font-family: 'UndefinedMedium'; /*a name to be used later*/
-    src: url('undefined-medium.ttf'); /*URL to font*/
+    background-color: var(--bg);
 }
 
 * {
-    --bg-color: #fafafa;
-    --text-color: #0c0c0c;
-    --accent-color: #3452eb;
-    color: var(--text-color);
-    font-family: UndefinedMedium;
+    --bg:        #0a0c10;
+    --text:      #e0e5f1;
+    --text-alt:  #242d40;
+    --highlight: #365aff;
+
+    color: var(--text);
+    font-family: Astonpoliz;
 }
 
-a {
-    color: var(--accent);
-    font-size: 16px;
-}
+/*//////////////////////////////////////////////*/
 
-/**= Sections =**/
-.home-section {
+.wrap {
+    max-width: 1600px;
+    margin: auto;
+    padding: 0 5.2%;
+}
+.small {
     display: flex;
-    flex-direction: column;
-    height:max-content;
-    color: var(--bg-color);
-    background-color: var(--text-color);
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
 }
-.home-section div {
-    color: var(--bg-color);
+.dot {
+    height: 6px;
+    width: 6px;
+    border-radius: 30%;
+    background: var(--highlight);
 }
-.home-section h1 {
-    align-self: center;
-    color: var(--bg-color);
+.imageFadeIn {
+    animation: imageFadeIn both;
+    animation-timeline: view(10% 5%);
 }
-.home-section h2 {
-    align-self: center;
-    color: var(--bg-color);
-    font-size: 22px;
-    margin: 0px;
+@keyframes imageFadeIn {
+    from {
+        opacity: 0;
+        scale: 0;
+        translate: 0 4rem;
+    }
+    to {
+        opacity: 1;
+        scale: 1;
+        translate: 0 0;
+    }
 }
-/**= Portifolio =**/
-.port-information {
-    margin: 8px 10%;
-    color: var(--bg-color);
+.textFadein {
+    animation: imageFadeIn both;
+    animation-timeline: view(10% 5%);
 }
-.port-information p {
-    color: inherit;
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--text-alt)
 }
-.port-information h1 {
-    margin-top: 8px;
-    font-size: 24px;
-    color: inherit;
+.avalability {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
 }
-.port-information ul li {
-    color: var(--bg-color);
+
+
+.port-hero {
+    padding-top: 4rem
 }
-.skills {
+.port-hero h1 {
+    font: 800  clamp(95px,12.7vw,204px)/.79 AireExterior;
+    letter-spacing: -0.05em;
+    text-transform: uppercase;
+    margin: auto;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+.port-hero h1 span {
+    font-family: AireExterior;
+}
+
+.port-work {
+    padding: 55px 0px;
+}
+.work-header {
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
-
-    padding: 14px;
-}
-.skills div {
-    margin: 0px 35px 10px 0px;
-}
-.skills li {
-    margin: 0px 35px 0px 0px;
-}
-.skills ul {
-    display: flex;
-    flex-direction: column;
-}
-.port-galery {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-start;
-
-    align-items: center;
-    padding: 14px;
     justify-content: center;
+    gap: 8px;
 }
-.port-iten {
-    padding: 4px;
-    margin: 2px;
+.work-header button {
+    background:    var(--text-alt);
+    color:         var(--text);
+    border:        1px solid var(--text-alt);
+    border-radius: 5px;
+    padding:       8px 15px;
+}
+.work-header button:hover {
+    border: 1px solid var(--text);
+}
+.work-header button:active {
+    background: var(--highlight);
+    color:      var(--bg);
+}
 
-    width: auto;
-    height: auto;
-
-    background: #0000;
-    transition: 250ms;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
+.work-galery {
+    padding-top: 3rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px 24px;
 }
-.port-iten:hover { background: var(--accent-color) }
-.port-iten img {
-    image-rendering: crisp-edges;
-    image-rendering: pixelated;
-}
-.port-wip {
-    color: var(--accent-color);
-}
-.port-iten p {
-    margin: 0px;
-    color: var(--bg-color);
-}
-/**= Socials =**/
-.socials-section {
-    display: flex;
-    height: 700px;
-    color: var(--bg-color);
-    background-color: var(--text-color);
-    align-items: center;
-    justify-content: center;
-}
-.socials-border {
-    padding: 32px;
-
-    border: solid var(--bg-color) 2px;
-}
-.socials-border a {
-    text-align: center;    
-    margin-top: 1vh;
+.project button {
+    width: 100%;
+    text-align: left;
+    border: none;
     
-    --s: 0.1em;   /* the thickness of the line */
-    --c: var(--accent-color); /* the color */
-    
-    color: var(--bg-color);
-    padding-bottom: var(--s);
-    background: linear-gradient(90deg,var(--c) 50%,var(--text-color) 0) calc(100% - var(--_p,0%))/200% 100%,
-    linear-gradient(var(--c) 0 0) 0% 100%/var(--_p,0%) var(--s) no-repeat;
-    
-    -webkit-background-clip: text,padding-box;
-            background-clip: text,padding-box;
-
-    transition: 250ms;
+    background: transparent;
+    padding: 0;
+    color: inherit;
 }
-.socials-border a:hover { --_p: 100% }
-.social-img {
+.project-media {
+    aspect-ratio: 1.15;
+    overflow: hidden;
+    position: relative;
+    border-radius: 0.5rem;
+    transition: transform .7s cubic-bezier(.2,.8,.2,1);
+}
+.project-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .7s cubic-bezier(.2,.8,.2,1);
+}
+.project:hover img {
+  transform: scale(1.04);
+}
+.project:hover .project-open img {
+    animation: projectOpen 0.2s steps(1, end) forwards;
+}
+@keyframes projectOpen {
+    0% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+
+.project-open img {
+    transition: none;
+    transform: translateX(0%);
+}
+.project-open {
+    position: absolute;
+    bottom: 32px;
+    right: 32px;
+    background: transparent;
+    height: 64px;
     width: 64px;
-    height: auto;
-
-    image-rendering: crisp-edges;
-    image-rendering: pixelated;
+    overflow: hidden;
 }
 
-/**= Navigation Header =**/
-.nav-container {
+.project-info {
     display: flex;
-    width: 90%;
-    text-align: center;
-    align-items: center;
-    
-    padding-bottom: 10px;
-    padding-top: 10px;
-
-    margin-left: auto;
-    margin-right: auto;
+    justify-content: space-between;
+    padding: 1rem 0.75rem;
 }
-.nav-logo {
-    float: left;
-    display: flex;
-    height: auto;
-
-    text-align: center;
-    align-items: center;
-
-    margin-right: auto;
+.project-info h3 {
+    font: 800 2rem AireExterior;
+    text-transform: uppercase;
+    margin-top: auto;
+    margin-bottom: auto;
 }
-.nav-logo img {
-    width: 64px;
-    image-rendering: crisp-edges;
-    image-rendering: pixelated;
-}
-.nav-logo-text {
-    margin: 0px 16px;
-    font-size: 24px;
-}
-.nav-menu {
-    float: right;
-    display: flex;
-    
-    margin-left: auto;
-}
-.nav-link { padding: 0px 12px }
-.nav-link a {
-    font-size: 18px;
 
-    text-align: center;    
-    margin-top: 1vh;
-    
-    --s: 0.1em;   /* the thickness of the line */
-    --c: var(--accent-color); /* the color */
-    
-    color: #0000;
-    padding-bottom: var(--s);
-    background: 
-    linear-gradient(90deg,var(--c) 50%,var(--text-color) 0) calc(100% - var(--_p,0%))/200% 100%,
-      linear-gradient(var(--c) 0 0) 0% 100%/var(--_p,0%) var(--s) no-repeat;
-    -webkit-background-clip: text,padding-box;
-            background-clip: text,padding-box;
-
-    transition: 250ms;
+.reveal {
+    opacity: 0;
+    filter: blur(5px);
+    transform: translateY(32px);
+    transition: all 0.5s;
 }
-.nav-link a:hover { --_p: 100% }
+@media(prefers-reduced-motion) {
+    .reveal {
+        transition: none;
+    }
+}
 
-/*
-#93c8fe
-#5fd78b
-#fe8178*/
+.visible {
+    opacity: 1;
+    transform: none;
+    filter: none;
+}
