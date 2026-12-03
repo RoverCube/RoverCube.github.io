@@ -85,7 +85,7 @@ body {
 }
 .port-hero h1 {
     font: 800  clamp(95px,12.7vw,204px)/.79 AireExterior;
-    letter-spacing: -0.05em;
+    letter-spacing: -0.02em;
     text-transform: uppercase;
     margin: auto;
     padding-top: 2rem;
@@ -150,23 +150,7 @@ body {
 .project:hover img {
   transform: scale(1.04);
 }
-.project:hover .project-open img {
-    animation: projectOpen 0.2s steps(1, end) forwards;
-}
-@keyframes projectOpen {
-    0% {
-        transform: translateX(-50%);
-    }
-    100% {
-        transform: translateX(-100%);
-    }
-}
 
-
-.project-open img {
-    transition: none;
-    transform: translateX(0%);
-}
 .project-open {
     position: absolute;
     bottom: 32px;
@@ -205,4 +189,34 @@ body {
     opacity: 1;
     transform: none;
     filter: none;
+}
+
+dialog { 
+    padding: 0px; 
+    border: none;
+    width: 85%;
+    height: 85%;
+    background: none;
+    overflow: scroll;
+}
+dialog::backdrop {
+    background-color: #0a0c1088;
+}
+.popUp{
+    display: flex;
+    border: solid 2px var(--highlight);
+    border-radius: 8px;
+    padding: 12px;
+    background: var(--bg);
+    color: var(--text);
+}
+.popUpHeader {
+    border: none;
+    padding: 0px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-bottom: 1px solid var(--text-alt);
+    justify-content: space-between;
+    transform: translateY(-16px);
 }

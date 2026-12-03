@@ -33,29 +33,43 @@
                 <button id="F-Other"      >Other</button>
             </div>
             <div class="work-galery wrap">
-                <article class="project reveal">                    
-                    <button>
+
+                
+            <article class="project reveal"
+                onmouseover="document.getElementById('POI0').src='images/portifolio/icons/openAnimated.gif'"
+                onmouseout="document.getElementById('POI0').src='images/portifolio/icons/openStatic.png'">
+                <button onclick="document.getElementById('Pop0').showModal()">
                         <div class="project-media">
-                            <img src="images/portifolio/blender+2d-rover.png" alt="a" loading="lazy">
-                            <span class="small">01</span>
+                            <img src="images/portifolio/2d-wallpaper-wip.png" alt="a" loading="lazy">
                             <div class="project-open">
-                                <img src="images/portifolio/projectOpen/off.png"      alt="off">
-                                <img src="images/portifolio/projectOpen/startoff.gif" alt="startop">
-                                <img src="images/portifolio/projectOpen/on.gif"       alt="on">
-                            </div>
+                                <img id="POI0" src="images/portifolio/icons/static.png"></div>
                         </div>
                         <div class="project-info">
                             <h3>rover cube</h3>
                             <p>character</p>
                         </div>
                     </button>
-
                 </article>
 
-
-
+                
 
             </div>
         </div>
+        <dialog id="Pop0" 
+        onclick="this.addEventListener('click', (e) => !this.firstElementChild.contains(e.target) && this.close())">
+            <div class="popUp" style="display: flex; flex-direction: column;">
+                <div class="popUpHeader">
+                    asd
+                </div>
+                <img style="width: 100%;" src="images/portifolio/2d-wallpaper-wip.png"></div>
+                
+                <img src="images/portifolio/icons/closeStatic.png"
+                width="64px" height="64px"
+                onmouseover="this.src='images/portifolio/icons/closeAnimated.gif'"
+                onmouseout="this.src='images/portifolio/icons/closeStatic.png'">
+                
+            </div>
+        </dialog>
+
     </body>
 </html>
